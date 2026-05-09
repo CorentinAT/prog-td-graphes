@@ -4,7 +4,7 @@ Je n'ai fait aucun bonus.
 
 ## Exercice 2 - Lecture de code et compréhension
 
-_Identifiez où sont définies les structures principales du graphe (WeightedGraph / PositionedGraph) et expliquez brièvement leur rôle et comment elles sont utilisées._
+### Identifiez où sont définies les structures principales du graphe (WeightedGraph / PositionedGraph) et expliquez brièvement leur rôle et comment elles sont utilisées.
 
 **WeightedGraph** est défini dans `dataStructure/weightedGraph.hpp`. Son rôle est de stocker les noeuds et les arêtes du graphe.
 
@@ -20,7 +20,7 @@ _Expliquez en quelques lignes le rôle des modules: - extraction OSM, - simplifi
 
 **Visualisation** affiche le contenu du graphe sous forme de points et de lignes à partir du positionnedGraph sur un espace 2D. Des méthodes pour afficher le résultat de l'algorithme de Dijkstra sont déjà implémentées. Le module connaît aussi le noeud qu'on a sélectionné, celui sur lequel la souris est, est le plus proche d'un noeud donnée.
 
-_Expliquez ce que vous comprenez des différentes étapes de simplification implémentées (fichier `src/simplification/simplify.cpp`) et les raisons pour lesquelles elles sont utilisées (leur impact sur la structure du graphe, les avantages/inconvénients, etc.)._
+### Expliquez ce que vous comprenez des différentes étapes de simplification implémentées (fichier `src/simplification/simplify.cpp`) et les raisons pour lesquelles elles sont utilisées (leur impact sur la structure du graphe, les avantages/inconvénients, etc.).
 
 **remove_degree_two_nodes_by_angle_threshold** récupère les noeuds qui ont plusieurs voisins, récupère le dégré de l'angle formé par les segments reliés par le noeud courant depuis ses voisins avec la fonction `get_degree_two_node_angle`. Si l'angle formé est suffisamment large, alors le noeud courant est supprimé et les deux voisins sont reliés par une ligne droite avec la fonction `replace_node_by_arc`. De cette manière, Les lignes légèrements courbées, donc qui contiennent beaucoup de noeuds pour former la courbe, sont remplacées par des lignes droites avec des noeuds seulement aux extrémités. En revanche, la carte affichée est moins représentative de la réalité.
 
