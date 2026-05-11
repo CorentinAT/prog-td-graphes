@@ -12,7 +12,7 @@ Je n'ai fait aucun bonus.
 
 Ensemble, ils représentent le réseau de routes sous forme de graphe.
 
-_Expliquez en quelques lignes le rôle des modules: - extraction OSM, - simplification, - visualisation._
+### Expliquez en quelques lignes le rôle des modules: - extraction OSM, - simplification, - visualisation.
 
 **Extraction OSM** lit un fichier OSM et créé un graphe à partir de celui-ci (noeuds et arêtes).
 
